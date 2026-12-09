@@ -1,0 +1,13 @@
+.venv/
+data/
+mlruns/
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+models/*
+!models/model.joblib
+!models/metadata.json
+!models/model.onnx
+mlflow.db
+mlruns/

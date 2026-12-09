@@ -1,0 +1,64 @@
+{
+  "threshold": 0.8400000000000001,
+  "cost_fp": 5.0,
+  "split_step": 500,
+  "raw_input_columns": [
+    "step",
+    "type",
+    "amount",
+    "oldbalanceOrg",
+    "oldbalanceDest"
+  ],
+  "model_features": [
+    "amount",
+    "is_transfer",
+    "hour",
+    "oldbalanceOrg",
+    "oldbalanceDest",
+    "amount_to_balance"
+  ],
+  "metrics": {
+    "va": {
+      "PR-AUC": 0.7504526228966177,
+      "precision": 0.7513274336283186,
+      "recall": 0.9988235294117647,
+      "fp": 562,
+      "fn": 2,
+      "cost": 2937.6
+    },
+    "test": {
+      "PR-AUC": 0.9336628702764507,
+      "precision": 0.9338028169014084,
+      "recall": 1.0,
+      "fp": 188,
+      "fn": 0,
+      "cost": 940.0
+    }
+  },
+  "trained_at": "2026-12-03T11:17:40.131431+00:00",
+  "lgbm_params": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 1.0,
+    "importance_type": "split",
+    "learning_rate": 0.1,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 100,
+    "n_jobs": null,
+    "num_leaves": 31,
+    "objective": null,
+    "random_state": 42,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0,
+    "subsample": 1.0,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0,
+    "max_bin": 4095,
+    "verbose": -1,
+    "scale_pos_weight": 549
+  },
+  "run_name": "lgbm-spw549-final"
+}
