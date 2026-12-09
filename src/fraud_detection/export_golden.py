@@ -1,5 +1,3 @@
-"""Export a golden file for .NET parity tests (raw input -> features -> probability)."""
-
 import hashlib
 import json
 from datetime import UTC, datetime
