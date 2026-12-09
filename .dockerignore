@@ -1,0 +1,10 @@
+.venv/
+.git/
+data/
+mlruns/
+mlartifacts/
+notebooks/
+tests/
+**/__pycache__/
+*.ipynb
+.pytest_cache/
