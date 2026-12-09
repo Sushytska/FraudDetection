@@ -9,11 +9,6 @@ from fraud_detection import config
 from fraud_detection.api import app
 from fraud_detection.schemas import Transaction
 
-pytestmark = pytest.mark.skipif(
-    not (config.MODEL_PATH).exists(),
-    reason="first run `python -m fraud_detection.train` to create model.joblib and metadata.json",
-)
-
 
 @pytest.fixture(scope="module")
 def client():

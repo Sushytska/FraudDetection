@@ -13,10 +13,6 @@ from fraud_detection import config
 GOLDEN = config.PROJECT_ROOT / "tests" / "fixtures" / "golden.json"
 REGENERATE = "golden.json is stale: run python -m fraud_detection.export_golden"
 
-pytestmark = pytest.mark.skipif(
-    not (config.MODEL_PATH).exists(), reason="model not trained yet"
-)
-
 
 def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
